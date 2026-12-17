@@ -1,0 +1,10 @@
+# Игнорировать всё
+/*
+
+# Разрешить только нужные файлы и папки
+!/.gitignore
+!/query_rag.py
+!/rag_data.py
+!/instructions.txt
+!/results/
+!/results/**

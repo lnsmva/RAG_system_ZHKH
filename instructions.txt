@@ -1,0 +1,14 @@
+Структура:
+RAG/
+    rag_data.py
+    query_rag.py 
+    api.py 
+documents/
+    ВСЕ об услугах ЖКХ.pdf
+    Вопрос-ответ ЯПК Платежи.docx
+
+
+1. Установка необходимых библиотек:
+pip install langchain langchain-core langchain-community langchain-text-splitters langchain-google-genai langchain-chroma chromadb pypdf docx2txt
+2. python rag_data.py
+3. python query_rag.py
